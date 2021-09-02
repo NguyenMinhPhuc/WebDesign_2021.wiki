@@ -46,3 +46,8 @@ Trong môn học này các em sẽ sử dụng một Text Editor hiện đại l
 Một tập tin HTML khi được xuất bản trên Internet sẽ trở thành trang web. Bạn sẽ cần có một tên miền và một máy chủ để thực hiện việc xuất bản này. Trong bài hướng này chúng ta sẽ tập trung vào học ngôn ngữ HTML. Hướng dẫn xuất bản nội dung tập tin HTML trên internet sẽ được đề cập trong một bài học khác.
 
 Lưu ý: Các bạn có thể bấm nút Chạy Thử có sau mỗi ví dụ để xem kết quả (hoặc hiệu chỉnh mã lệnh).
+
+
+***
+
+[Home](https://github.com/NguyenMinhPhuc/WebDesign_2021/wiki)
